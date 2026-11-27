@@ -33,6 +33,10 @@ content:
               label: Kultura i institucije
             - name: poslovni
               label: Poslovni klijenti
+            - name: podcast
+              label: Video podcast
+            - name: sport
+              label: Sport
             - name: autorski
               label: Autorski
       - name: oznaka

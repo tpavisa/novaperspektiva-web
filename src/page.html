@@ -111,7 +111,7 @@ section.block{padding-top:96px;padding-bottom:96px}
 /* works */
 .works-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
-.chip{font-family:inherit;font-size:14px;font-weight:600;padding:10px 18px;min-height:44px;border-radius:999px;cursor:pointer;background:transparent;color:var(--text2);border:1.5px solid #4A4741}
+.chip{display:inline-flex;align-items:center;gap:8px;font-family:inherit;font-size:14px;font-weight:600;padding:10px 18px;min-height:44px;border-radius:999px;cursor:pointer;background:transparent;color:var(--text2);border:1.5px solid #4A4741}
 .chip:hover{border-color:var(--text2)}
 .chip[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
 .works{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:40px 28px}
@@ -239,9 +239,11 @@ footer .note{flex-basis:100%;margin:0;font-size:13px;line-height:1.5;color:var(-
     </div>
     <div class="chips" role="group" aria-label="Filtriraj radove">
       <button class="chip" type="button" data-filter="sve" aria-pressed="true">Sve</button>
-      <button class="chip" type="button" data-filter="poslovni" aria-pressed="false">Tvrtke i obrti</button>
-      <button class="chip" type="button" data-filter="kultura" aria-pressed="false">Kultura, sport i događanja</button>
-      <button class="chip" type="button" data-filter="autorski" aria-pressed="false">Autorski</button>
+      <button class="chip" type="button" data-filter="poslovni" aria-pressed="false"><span class="dot sm" style="background:var(--orange)"></span>Tvrtke i obrti</button>
+      <button class="chip" type="button" data-filter="kultura" aria-pressed="false"><span class="dot sm" style="background:var(--blue)"></span>Kultura i događanja</button>
+      <button class="chip" type="button" data-filter="podcast" aria-pressed="false"><span class="dot sm" style="background:var(--coral)"></span>Video podcast</button>
+      <button class="chip" type="button" data-filter="sport" aria-pressed="false"><span class="dot sm" style="background:var(--cyan)"></span>Sport</button>
+      <button class="chip" type="button" data-filter="autorski" aria-pressed="false"><span class="dot sm" style="background:var(--purple)"></span>Autorski</button>
     </div>
   </div>
 

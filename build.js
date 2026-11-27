@@ -31,7 +31,7 @@ const radovi = (fs.existsSync(radDir) ? fs.readdirSync(radDir) : [])
   .filter((r) => r && r.naslov && r.objavljeno !== false)
   .sort((a, b) => (Number(a.redoslijed) || 0) - (Number(b.redoslijed) || 0) || a.naslov.localeCompare(b.naslov, "hr"));
 
-const BOJE_KATEGORIJA = { kultura: "#53B1FB", poslovni: "#FCB355", autorski: "#8A56C2" };
+const BOJE_KATEGORIJA = { kultura: "#53B1FB", poslovni: "#FCB355", podcast: "#FA6664", sport: "#2EF1E9", autorski: "#8A56C2" };
 const BOJE_NAVODNIKA = { plava: "#53B1FB", narancasta: "#FCB355", koraljna: "#FA6664", ljubicasta: "#8A56C2", tirkizna: "#2EF1E9" };
 const PLAY_SMALL = '<svg width="14" height="14" viewBox="0 0 24 24" fill="#F4F2EE" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
 const CORNERS = '<span class="vf s tl"></span><span class="vf s tr"></span><span class="vf s bl"></span><span class="vf s br"></span>';
