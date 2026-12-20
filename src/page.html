@@ -73,7 +73,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(20,20,20,.92);backdrop-f
 nav ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;font-size:15px;font-weight:500}
 nav a{text-decoration:none}
 nav .btn{min-height:44px;padding:12px 20px;font-size:15px}
-@media (max-width:640px){nav ul li:not(:last-child){display:none}}
+@media (max-width:640px){nav ul li:not(:last-child){display:none}.nav{flex-wrap:nowrap}nav .btn{min-height:44px;padding:10px 16px;font-size:14px;white-space:nowrap}}
 
 /* hero: pozadinski video preko cijele širine */
 .hero{position:relative;width:100%;aspect-ratio:16/9;min-height:600px;max-height:calc(100svh - 72px);overflow:hidden;display:flex;align-items:center;background:#0E0E0D}
@@ -101,7 +101,7 @@ nav .btn{min-height:44px;padding:12px 20px;font-size:15px}
 /* clients */
 .clients{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
 .clients .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 40px}
-.clients .eyebrow{font-size:12px;letter-spacing:.24em;color:var(--faint)}
+.clients .eyebrow{font-size:15px;letter-spacing:0;text-transform:none;color:var(--faint)}
 .clients b{font-size:16px;font-weight:600;color:var(--text2)}
 @media (max-width:640px){.clients .wrap{flex-direction:column;align-items:stretch;gap:0;padding-top:24px;padding-bottom:12px}.clients .eyebrow{margin-bottom:8px}.clients b{padding:12px 0;border-top:1px solid var(--line2)}}
 
@@ -140,7 +140,7 @@ section.block{padding-top:96px;padding-bottom:96px}
 .kicker{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .steps{margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));border-top:1px solid var(--line);list-style:none;padding:0}
 .steps li{padding:28px 24px 0 0;display:flex;flex-direction:column;gap:10px}
-.steps .n{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+.steps .n{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--faint)}
 .steps b{font-size:21px;font-weight:800}
 .steps span{font-size:16px;line-height:1.5;color:var(--muted)}
 
@@ -234,7 +234,6 @@ footer .note{flex-basis:100%;margin:0;font-size:13px;line-height:1.5;color:var(-
 <section id="radovi" class="wrap block" style="padding-bottom:40px">
   <div class="works-head">
     <div class="head" style="margin:0">
-      <div class="eyebrow">Radovi</div>
       <h2>Odabrani projekti</h2>
     </div>
     <div class="chips" role="group" aria-label="Filtriraj radove">
@@ -254,7 +253,6 @@ footer .note{flex-basis:100%;margin:0;font-size:13px;line-height:1.5;color:var(-
 
 <section id="usluge" class="wrap block">
   <div class="head">
-    <div class="eyebrow">Usluge</div>
     <h2>Cijela produkcija na jednom mjestu</h2>
   </div>
   <div class="two">
@@ -282,10 +280,10 @@ footer .note{flex-basis:100%;margin:0;font-size:13px;line-height:1.5;color:var(-
     </div>
   </div>
   <ol class="steps">
-    <li><span class="n" style="color:var(--cyan)">01</span><b>Ideja i scenarij</b><span>Zajedno definiramo cilj, publiku i priču.</span></li>
-    <li><span class="n" style="color:var(--blue)">02</span><b>Snimanje</b><span>Planiranje snimanja i realizacija na terenu ili u studiju.</span></li>
-    <li><span class="n" style="color:var(--orange)">03</span><b>Postprodukcija</b><span>Montaža, zvuk, boja, titlovi i grafika.</span></li>
-    <li><span class="n" style="color:var(--coral)">04</span><b>Objava</b><span>Gotovi formati za web, YouTube, društvene mreže i oglase.</span></li>
+    <li><span class="n">01</span><b>Ideja i scenarij</b><span>Zajedno definiramo cilj, publiku i priču.</span></li>
+    <li><span class="n">02</span><b>Snimanje</b><span>Planiranje snimanja i realizacija na terenu ili u studiju.</span></li>
+    <li><span class="n">03</span><b>Postprodukcija</b><span>Montaža, zvuk, boja, titlovi i grafika.</span></li>
+    <li><span class="n">04</span><b>Objava</b><span>Gotovi formati za web, YouTube, društvene mreže i oglase.</span></li>
   </ol>
 </section>
 
@@ -297,13 +295,12 @@ footer .note{flex-basis:100%;margin:0;font-size:13px;line-height:1.5;color:var(-
       <div class="cap"><b>Tomislav Paviša</b> · producent i osnivač</div>
     </div>
     <div class="copy">
-      <div class="eyebrow">Kako radimo</div>
       <h2>Ekipa po mjeri projekta</h2>
       <p class="lead">Nova Perspektiva je video produkcija iz Zagreba koju vodi producent Tomislav Paviša. Za svaki projekt okupljamo ekipu prema njegovim potrebama: od jednog snimatelja za kratke videe za društvene mreže do veće ekipe za snimanje događanja.</p>
       <p class="lead">Vi imate jednu kontakt osobu od prvog razgovora do isporuke, a projekt dobiva točno onoliko ljudi koliko mu treba.</p>
       <div class="points">
-        <div><span class="dot sm" style="background:var(--cyan)"></span><b>Jedna kontakt osoba</b><span>Producent koji vodi projekt od ideje do objave.</span></div>
-        <div><span class="dot sm" style="background:var(--orange)"></span><b>Provjereni suradnici</b><span>Dodatni snimatelji i stručnjaci kad ih projekt traži.</span></div>
+        <div><b>Jedna kontakt osoba</b><span>Producent koji vodi projekt od ideje do objave.</span></div>
+        <div><b>Provjereni suradnici</b><span>Dodatni snimatelji i stručnjaci kad ih projekt traži.</span></div>
       </div>
     </div>
   </div>
@@ -315,7 +312,6 @@ footer .note{flex-basis:100%;margin:0;font-size:13px;line-height:1.5;color:var(-
   <div class="vf-box contact">
     <span class="vf lg tl"></span><span class="vf lg tr"></span><span class="vf lg bl"></span><span class="vf lg br"></span>
     <div class="in">
-      <div class="kicker" style="letter-spacing:.18em"><span class="dot rec"></span>KONTAKT</div>
       <h2>Imate ideju za video?</h2>
       <p class="lead">Javite se i ostvarimo vaše ideje zajedno.</p>
       <div class="btns" style="margin-top:8px">

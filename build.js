@@ -58,7 +58,7 @@ parts.RADOVI = radovi.map((w) => {
   const tag = w.link ? "a" : "div";
   const linkAttrs = w.link ? ` href="${esc(w.link)}" target="_blank" rel="noopener"` : "";
   const thumb = w.slika
-    ? `<img src="${esc(w.slika)}" alt="${esc(w.naslov)}" loading="lazy" width="1280" height="720">`
+    ? `<img src="${esc(w.slika)}" alt="" loading="lazy" width="1280" height="720">`
     : `<span class="ph">[KADAR IZ VIDEA]</span>`;
   const oznaka = w.oznaka
     ? `\n      <div class="tag"><span class="dot sm" style="background:${BOJE_KATEGORIJA[w.kategorija] || "#B9B5AD"}"></span>${esc(w.oznaka)}</div>`
@@ -96,7 +96,6 @@ parts.FOTOGRAFIJA = postavke.fotografija
 const prep = preporuke.filter((p) => p && p.citat);
 parts.PREPORUKE = prep.length ? `<section id="preporuke" class="wrap block" style="padding-top:40px">
   <div class="head">
-    <div class="eyebrow">Preporuke</div>
     <h2>Što kažu klijenti</h2>
   </div>
   <div class="quotes">
